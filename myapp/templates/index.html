@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - SwiftBuy</title>
+
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Shared Theme Gradient */
+        .brand-gradient {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        }
+        /* Hover zoom effect for images */
+        .product-card img {
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+    {% load static %}
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans flex flex-col min-h-screen">
+
+    <!-- Navigation Bar (Matches About Page) -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600 flex items-center gap-2">
+                <i class="fa-solid fa-bag-shopping"></i> SwiftBuy
+            </a>
+            <div class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                <a href="#" class="text-indigo-600 font-semibold transition">Home</a>
+                <a href="{% url 'about' %}" class="hover:text-indigo-600 transition">About</a>
+                <a href="{% url 'products' %}" class="hover:text-indigo-600 transition">Shop</a>
+                <a href="#" class="hover:text-indigo-600 transition">Contact</a>
+            </div>
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="brand-gradient text-white py-24 text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-6 tracking-tight">
+                SwiftBuy
+            </h1>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto opacity-90 leading-relaxed mb-8">
+                Your one-stop shop for all your needs! Browse our wide selection of products and enjoy a seamless shopping experience.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+            
+            <!-- Call to Action Buttons (Your original links styled as buttons) -->
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="{% url 'products' %}" class="bg-white text-indigo-600 px-8 py-3 rounded-full font-bold shadow-lg hover:bg-gray-100 transition transform hover:-translate-y-1">
+                    <i class="fa-solid fa-store mr-2"></i> Browse Products
+                </a>
+                <a href="{% url 'about' %}" class="border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-indigo-600 transition">
+                    Learn More About Us
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow container mx-auto px-6 py-12">
+
+        <!-- Featured Products Section -->
+        <section>
+            <div class="flex items-center justify-center mb-10">
+                <div class="h-1 w-16 bg-indigo-500 rounded mr-4"></div>
+                <h2 class="text-3xl font-bold text-gray-900">Featured Products</h2>
+                <div class="h-1 w-16 bg-indigo-500 rounded ml-4"></div>
+            </div>
+
+            <!-- Image Grid -->
+            <!-- Using grid-cols-2 for mobile, 3 for tablet, 5 for desktop since you have 10 images -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+                
+                <!-- Product 1 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image1.jpeg' %}" alt="Featured Product 1" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image2.jpeg' %}" alt="Featured Product 2" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image3.jpeg' %}" alt="Featured Product 3" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image4.jpeg' %}" alt="Featured Product 4" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image5.jpeg' %}" alt="Featured Product 5" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image6.jpeg' %}" alt="Featured Product 6" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image7.jpeg' %}" alt="Featured Product 7" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image8.jpeg' %}" alt="Featured Product 8" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image9.jpeg' %}" alt="Featured Product 9" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card bg-white p-2 rounded-xl shadow hover:shadow-lg transition overflow-hidden">
+                    <img src="{% static 'images/image10.jpeg' %}" alt="Featured Product 10" class="w-full h-48 object-cover rounded-lg">
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 mt-auto">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400">&copy; 2025 SwiftBuy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

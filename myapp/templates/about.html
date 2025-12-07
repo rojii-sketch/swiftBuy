@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - SwiftBuy</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    
+
+    <style>
+        /* Custom gradient for the brand */
+        .brand-gradient {
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+        }
+    </style>
+    <!--To load and use static file-->
+    {% load static %}
+
+<link href="{% static 'css/about.css' %}" rel="stylesheet">
+
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans flex flex-col min-h-screen">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600 flex items-center gap-2">
+                <i class="fa-solid fa-bag-shopping"></i> SwiftBuy
+            </a>
+            <div class="hidden md:flex space-x-6 text-gray-600">
+                <a href="{% url 'index' %}" class="hover:text-indigo-600 transition">Home</a>
+                <a href="{% url 'about' %}" class="text-indigo-600 font-semibold transition">About</a>
+                <a href="{% url 'products' %}" class="hover:text-indigo-600 transition">Shop</a>
+                <a href="#" class="hover:text-indigo-600 transition">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-gray-600 focus:outline-none">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="brand-gradient text-white py-20 text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">About Us</h1>
+            <p class="text-lg md:text-xl max-w-2xl mx-auto opacity-90 leading-relaxed">
+                Welcome to SwiftBuy! We are dedicated to providing you with the best online shopping experience. 
+                Our platform offers a wide range of products at competitive prices, ensuring that you find exactly what you need.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow container mx-auto px-6 py-12">
+
+        <!-- Mission Section -->
+        <section class="mb-16 text-center">
+            <div class="max-w-3xl mx-auto">
+                <div class="inline-block p-3 rounded-full bg-indigo-100 text-indigo-600 mb-4">
+                    <i class="fa-solid fa-bullseye text-2xl"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-6">Our Mission</h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    At SwiftBuy, our mission is to make online shopping easy, convenient, and enjoyable for everyone. 
+                    We strive to offer high-quality products, exceptional customer service, and fast delivery to meet the needs of our customers.
+                </p>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section>
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-10">Why Choose SwiftBuy?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Best Price -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 border-t-4 border-indigo-500">
+                    <div class="w-14 h-14 bg-indigo-50 rounded-full flex items-center justify-center text-indigo-600 mb-6">
+                        <i class="fa-solid fa-tag text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Best Price</h3>
+                    <p class="text-gray-600 mb-6">
+                        We are committed to offering the best prices on all our products. We work directly with manufacturers to eliminate middlemen costs, passing the savings on to you.
+                    </p>
+                    <button class="text-indigo-600 font-semibold hover:text-indigo-800 transition flex items-center gap-2">
+                        Learn More <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </button>
+                </div>
+
+                <!-- Card 2: Wide Selection -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 border-t-4 border-purple-500">
+                    <div class="w-14 h-14 bg-purple-50 rounded-full flex items-center justify-center text-purple-600 mb-6">
+                        <i class="fa-solid fa-layer-group text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Wide Selection</h3>
+                    <p class="text-gray-600 mb-6">
+                        At SwiftBuy, we offer a vast selection of products across various categories. Whether you're looking for electronics, fashion, or home goods, you'll find it all here.
+                    </p>
+                    <button class="text-purple-600 font-semibold hover:text-purple-800 transition flex items-center gap-2">
+                        Learn More <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </button>
+                </div>
+
+                <!-- Card 3: Fast Delivery -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 border-t-4 border-pink-500">
+                    <div class="w-14 h-14 bg-pink-50 rounded-full flex items-center justify-center text-pink-600 mb-6">
+                        <i class="fa-solid fa-truck-fast text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Fast Delivery</h3>
+                    <p class="text-gray-600 mb-6">
+                        We understand the importance of speed. That's why we prioritize quick processing and shipping of your orders, ensuring you receive your purchases ASAP.
+                    </p>
+                    <button class="text-pink-600 font-semibold hover:text-pink-800 transition flex items-center gap-2">
+                        Learn More <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400">&copy; 2025 SwiftBuy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
